@@ -1,0 +1,5 @@
+{
+  "name": "GitHub开源项目分析网站",
+  "description": "A world-class GitHub repository analytics tool providing deep insights into code lines, contributor stats, and language distribution using Gemini AI analysis.",
+  "requestFramePermissions": []
+}
